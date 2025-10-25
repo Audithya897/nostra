@@ -1,0 +1,796 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:  20px;
+}
+
+.navbar__s1__title{
+    margin-left: 10px;
+    margin-top: 5px;
+    padding: 10px;
+    font-size: 34px;
+}
+
+.navbar__s2{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    
+}
+.navbar__menu-toggle{
+    display: none;
+    cursor: pointer;
+}
+
+.navbar__menu-toggle .bar{
+    width: 25px;
+    height: 3px;
+    background-color: black;
+    margin: 5px 0;
+    transition: 0.4s;
+}
+
+@media (max-width:768px){
+    .navbar__s2{
+        display: none;
+    }
+    .navbar__menu-toggle{
+        display: block;
+        position: absolute;
+        top: 35px;
+        right: 20px;
+    }
+
+    .navbar__s2.active{
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        padding: 20px;
+        box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.1);
+    }
+}
+
+.navbar__s2 a{
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+    padding: 5px;
+    transition: 0.2s;
+    font-weight: 400;
+}
+
+.navbar__s2 a:hover{
+    color: black;
+    text-decoration: underline;
+}
+.fashion__image{
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* --- Contact Section --- */
+
+/* This centers the whole section on the page */
+.contact-section {
+  max-width: 1300px;
+  margin: 60px auto;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* This is the main dark box */
+.contact-form-container {
+  max-width: 700px; /* Sets a nice width for the form */
+  margin: 0 auto; /* Centers the dark box */
+  background-color: #1D1D1D; /* Dark background */
+  color: #ffffff; /* All text inside will be white */
+  padding: 40px;
+  border-radius: 10px; /* Rounded corners */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.contact-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+
+/* This styles the container for each label/input pair */
+.form-group {
+  margin-bottom: 20px; /* Space between each field */
+}
+
+/* This styles the labels (Name:, Email:, Message:) */
+.form-group label {
+  display: block; /* Puts the label on its own line */
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 8px; /* Space between label and input box */
+}
+
+/* This styles the text boxes and the message area */
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+  width: 100%; /* Makes the input fill the container */
+  padding: 12px 15px;
+  font-size: 1rem;
+  background-color: #ffffff; /* White background */
+  border: 1px solid #ccc;
+  border-radius: 6px; /* Rounded corners for the inputs */
+  box-sizing: border-box; /* IMPORTANT: prevents padding from breaking width */
+  color: #333; /* Dark text for typing */
+}
+
+/* Allows the user to resize the message box, but only vertically */
+.form-group textarea {
+  resize: vertical;
+}
+
+/* Optional: Adds a highlight when you click into a box */
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0,123,255,0.5);
+}
+
+/* This styles the blue submit button */
+.submit-btn {
+  background-color: #007bff; /* Blue color from your image */
+  color: #ffffff;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: #0056b3; /* A darker blue on hover */
+}
+
+
+
+.fashion__image img{
+    position: absolute;
+    top: 0;
+    width: 95%; 
+    height: 80vh;
+    object-fit: cover;
+    z-index: 1;
+   
+    border-radius: 10px;
+    margin-right: 40px;
+    
+    margin-left: 40px;
+
+}
+
+.fashion__image__text{
+    position: relative;
+    text-align: center;
+    z-index: 3;
+
+}
+
+.fashion__image__text h2{
+    font-size: 3.5em;
+    font-weight: bold;
+}
+
+.fashion__image__text h4{
+    font-size: 1.2em;
+    margin-bottom: 25px;
+}
+
+.shop__button{
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 12px 24px;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+    border-radius: 10px;
+    top: 10px;
+}
+
+.shop__button:hover{
+    opacity: 0.8;
+
+}
+
+.arrow{
+    position: absolute; 
+    top: -100px; 
+    transform: translateY(-50%); 
+    font-size: 10em; 
+    cursor: pointer;
+    padding: 10px 15px; 
+    color: white; 
+    
+    border-radius: 50%; 
+    user-select: none; 
+    transition: backgroud-color 0.3s ease; 
+    z-index: 3; 
+
+}
+
+.arrow:hover {
+    cursor: pointer;
+    z-index: 0.1;
+
+}
+
+.left-arrow {
+    left: -50px; 
+}
+
+.right-arrow {
+    right: -50px; 
+}
+
+.brand{
+   margin-bottom: 10px;
+}
+
+.brand_image_name{
+   
+    margin-left: 10px;
+    padding-left: 30px;
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+
+.brand-item {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;   
+    gap: 8px;              
+}
+
+
+.brand-item p {
+    font-size: 14px;
+    color: #333; 
+    font-weight: 500;
+}
+
+
+.brand_image img {
+    height: 100px;
+}
+
+
+.brand_image {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start; 
+    gap: 50px;
+    padding: 20px 0;
+}
+.new__arrivals__name{
+    width: 100%;
+    margin-left: 10px;
+    margin-top: 5px;
+    padding: 10px;
+    font-size: 34px;
+    margin-right: 50px;
+}
+
+
+
+.new__arrivals__images{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.product-card{
+    position: relative;
+    flex-basis: 280px;
+    
+    max-width: 300px;
+    background-color: #f4f4f4;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.shop-now-btn{
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ffffff;
+    padding: 10px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    box-shadow: 0 2px 5px rgba(0,0,0, 0.2);
+    transition: transform 0.2s ease;
+}
+
+.shoop-now-btn:hover{
+     transform: translateX(-50%)
+     scale(1.05);
+}
+
+.Most__wanted__name{
+    width: 100%;
+    margin-left: 10px;
+    margin-top: 5px;
+    padding: 10px;
+    font-size: 34px;
+    margin-right: 50px;
+}
+
+
+
+.Most__wanted__images{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+/* --- Limited Offer Section --- */
+
+.limited-offer {
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  flex-wrap: wrap; 
+  gap: 40px; 
+  
+  background-color: #1D1D1D; 
+  color: #ffffff; 
+  
+  
+  max-width: 1300px;
+  margin: 60px auto; 
+  padding: 50px; 
+  box-sizing: border-box;
+  border-radius: 10px; 
+}
+
+
+.limited-offer-image {
+  flex: 1; 
+  min-width: 300px; 
+}
+
+.limited-offer-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px; 
+}
+
+
+.limited-offer-content {
+  flex: 1; 
+  min-width: 300px;
+}
+
+.limited-offer-content h2 {
+  font-family: Arial, sans-serif;
+  font-size: 2.8rem; /* Large, bold heading */
+  font-weight: 700;
+  margin: 0;
+}
+
+.limited-offer-content p {
+  font-family: Arial, sans-serif;
+  font-size: 1.1rem; /* Subtitle text */
+  margin-top: 15px;
+  margin-bottom: 30px; /* Space above the button */
+  max-width: 400px; /* Prevents the text from getting too wide */
+}
+
+/* * --- Overriding the "Shop Now" Button ---
+ * This targets the .shop-now-btn only when it's inside
+ * .limited-offer-content, so it doesn't affect your product cards.
+*/
+.limited-offer-content .shop-now-btn {
+  /* --- 1. RESET positioning --- */
+  position: static; /* Resets 'position: absolute' from the product card */
+  transform: none;  /* Resets the 'translateX(-50%)' */
+
+  /* --- 2. NEW styles --- */
+  border-radius: 8px; /* The rectangular rounded corners */
+  padding: 12px 24px; /* A slightly larger button */
+  font-size: 1rem;
+  font-weight: 600;
+  
+  /* These are likely the same, but good to be sure */
+  background-color: #ffffff;
+  color: #1D1D1D;
+  text-decoration: none;
+}
+
+/* Optional: Keep the hover effect */
+.limited-offer-content .shop-now-btn:hover {
+  transform: scale(1.05); /* Resets the old transform and adds a new one */
+}
+
+/* --- Newsletter Section --- */
+
+.newsletter-section {
+  /* This centers all the text and form elements inside */
+  text-align: center; 
+  
+  /* Standard spacing and centering for the section */
+  max-width: 1300px;
+  margin: 60px auto; /* Adds space above/below and centers it */
+  padding: 40px 20px; /* Padding inside the section */
+  box-sizing: border-box;
+}
+
+.newsletter-title {
+  font-family: Arial, sans-serif;
+  font-size: 2.5rem; /* Large heading */
+  font-weight: 700;
+  color: #1D1D1D; /* Dark text */
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.newsletter-subtitle {
+  font-family: Arial, sans-serif;
+  font-size: 1.1rem;
+  color: #555; /* Slightly lighter text */
+  margin-bottom: 30px;
+  
+  /* Constrains the width of the text so it's not too long */
+  max-width: 600px; 
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.newsletter-form {
+  /* This container will also be centered by the parent's text-align */
+  width: 100%;
+}
+
+.newsletter-input {
+  width: 100%;
+  max-width: 700px; /* Prevents the input from becoming too wide */
+  
+  /* --- This creates the "line" style --- */
+  border: none; /* Remove all default borders */
+  border-bottom: 2px solid #333; /* Add only a bottom border */
+  background-color: transparent; /* Make the box invisible */
+  
+  padding: 15px 10px; /* Space inside the input */
+  margin-bottom: 25px; /* Space between the input and the button */
+  
+  font-size: 1rem;
+  box-sizing: border-box; /* Ensures padding doesn't break the width */
+}
+
+/* Optional: Style for when the user clicks the input */
+.newsletter-input:focus {
+  outline: none; /* Remove the blue browser glow */
+  border-bottom-color: #007bff; /* Change color on focus (optional) */
+}
+
+.newsletter-subscribe-btn {
+  background-color: #1D1D1D; /* Dark background */
+  color: #ffffff; /* White text */
+  border: none;
+  border-radius: 6px; /* Slightly rounded corners */
+  padding: 12px 30px; /* Generous padding */
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.newsletter-subscribe-btn:hover {
+  background-color: #333; /* A slightly lighter black on hover */
+}
+
+/* --- Footer Section --- */
+
+.site-footer {
+  /* This dark color matches your "Limited Offer" bg */
+  background-color: #1D1D1D; 
+  
+  /* This makes all the text inside white */
+  color: #ffffff; 
+  
+  font-family: Arial, sans-serif;
+  
+  /* Generous padding inside the footer */
+  padding: 60px 40px; 
+  
+  /* Aligns everything to the left */
+  text-align: left; 
+  
+  /* Center the footer if it has a max-width */
+  max-width: 1300px; 
+  margin: 0 auto; 
+  box-sizing: border-box;
+}
+
+.footer-brand {
+  font-size: 2.5rem; /* Large "Nostra" title */
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.footer-description {
+  font-size: 1rem;
+  color: #ccc; /* Slightly grey text, like in the image */
+  line-height: 1.6;
+  max-width: 450px; /* Constrains the paragraph width */
+  margin-bottom: 30px; /* Space below paragraph */
+}
+
+.social-icons {
+  margin-bottom: 30px; /* Space below icons */
+}
+
+.social-icons a {
+  color: #ffffff; /* White icons */
+  text-decoration: none; /* Remove underline */
+  font-size: 1.5rem; /* Makes icons larger */
+  
+  /* This creates the space BETWEEN icons */
+  margin-right: 25px; 
+  
+  transition: color 0.2s ease;
+}
+
+.social-icons a:hover {
+  color: #aaa; /* Fades the icon on hover */
+}
+
+.copyright {
+  font-size: 0.9rem;
+  color: #aaa; /* Lighter, less important text */
+  margin: 0;
+}
+
+/* --- Global Font Style --- */
+/* It's good practice to set this once */
+body {
+  font-family: "Poppins", sans-serif;
+  color: #333; 
+}
+
+
+.search-section {
+  /* Aligns with your other centered content */
+  max-width: 1300px;
+  margin: 30px auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.search-bar-container {
+  position: relative; /* Needed to place the icon */
+  width: 100%;
+  color: black;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 15px; /* Space inside the input */
+  padding-right: 40px; /* Space for the icon */
+  font-size: 1rem;
+  border: none;
+  border-bottom: 2px solid #ccc; /* The line style from your image */
+  box-sizing: border-box;
+}
+
+.search-input:focus {
+  outline: invert; /* Remove blue glow on click */
+  border-bottom-color: #333; /* Darker line on focus */
+}
+
+.search-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+}
+
+/* --- Main Collections Layout --- */
+.collections-container {
+  display: flex; /* This creates the two-column layout */
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 20px;
+  gap: 40px; /* Space between sidebar and grid */
+  box-sizing: border-box;
+}
+
+/* --- Filter Sidebar (Left Column) --- */
+.filter-sidebar {
+  flex-basis: 250px; /* Sets a fixed width for the sidebar */
+  flex-shrink: 0; /* Prevents the sidebar from shrinking */
+}
+
+.filter-group {
+  margin-bottom: 30px;
+}
+
+.filter-group h4 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 15px 0;
+  color: #1D1D1D;
+}
+
+.filter-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.filter-list li {
+  margin-bottom: 12px;
+}
+
+/* For "Occasion" text links */
+.filter-group-occasion li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1.1rem;
+  transition: color 0.2s ease;
+}
+
+.filter-group-occasion li a:hover {
+  color: #007bff; /* Optional: hover color */
+}
+
+/* For "Colors" and "Arrivals" checkboxes */
+.filter-list li {
+  display: flex;
+  align-items: center;
+}
+
+.filter-list input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin-right: 10px;
+}
+
+.filter-list label {
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* --- Product Grid (Right Column) --- */
+.product-grid {
+  flex-grow: 1; /* Takes up all remaining space */
+  display: grid;
+  
+  /* This creates the 3-column grid */
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 25px;
+}
+
+.collection-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  /* A very subtle shadow, like in the image */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); 
+}
+
+.card-image-container {
+  /* This is the grey box behind the image */
+  background-color: #f4f4f4; 
+}
+
+.collection-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-content h5 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 5px 0;
+  color: #1D1D1D;
+}
+
+.card-content .price {
+  font-size: 1rem;
+  color: #555;
+  margin: 0;
+}
+
+/* --- Responsive Design --- */
+
+/* For Tablets */
+@media (max-width: 992px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+  }
+}
+
+/* For Mobile Phones */
+@media (max-width: 768px) {
+  .collections-container {
+    flex-direction: column; /* Stack sidebar on top of grid */
+  }
+
+  .filter-sidebar {
+    flex-basis: auto; /* Resets the fixed width */
+    width: 100%;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr); /* Keep 2 columns or... */
+  }
+}
+
+/* For Small Mobile Phones */
+@media (max-width: 576px) {
+  .product-grid {
+    grid-template-columns: 1fr; /* 1 column */
+  }
+}
+
+
+
